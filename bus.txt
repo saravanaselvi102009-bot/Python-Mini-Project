@@ -1,0 +1,10 @@
+Saravana,101,3,30
+Priya,102,5,50
+Kaviya,103,2,20
+Saravana',34,1,10
+Zara,37,2,20
+Preethi,67,5,50
+Saravana,67,8,80
+Lakshmi,29,2,20
+Gopika,50,9,90
+Sanjana,17,2,20
